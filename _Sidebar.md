@@ -1,4 +1,4 @@
-## Home
+## Team
 * [Convention](https://github.com/yooyouny/logistics-management-service/wiki/Convention)
 ## Work
 * [API Design](https://github.com/yooyouny/logistics-management-service/wiki/API-DESIGN)
